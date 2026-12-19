@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/jazzzny.ico' | relative_url }}">
+  <link rel="stylesheet" href="https://use.typekit.net/abu5fcz.css">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>
+      <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects/' %} class="active"{% endif %}>projects</a>
+      <a href="{{ '/tools/' | relative_url }}"{% if page.url == '/tools/' %} class="active"{% endif %}>tools</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <img src="{{ '/assets/img/madewithmac.gif' | relative_url }}" width="88" height="31" alt="Made with Mac OS">
+    © {{ site.time | date: '%Y' }} {{ site.title }}
+  </footer>
+</body>
+</html>

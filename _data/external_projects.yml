@@ -1,0 +1,7 @@
+- title: PowerFox
+  description: Modern web browsers for PowerPC and Intel Macs
+  url: https://powerfox.org/
+  icon: /assets/icons/powerfox.png
+  order: 4
+  category: Legacy Mac OS X
+  featured_order: 2

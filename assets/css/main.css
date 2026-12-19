@@ -1,0 +1,270 @@
+body {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 0 6%;
+  color: #18181a;
+  background: #fff;
+  font: 19px/1.45 myriad-pro, "Myriad Pro", Helvetica, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: -0.012em;
+}
+
+header, nav, main, article, section, figure, figcaption, footer {
+  display: block;
+}
+
+a {
+  color: #065fca;
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+header {
+  padding-top: 40px;
+  line-height: 32px;
+}
+
+header a {
+  color: inherit;
+}
+
+.name {
+  font-size: 27px;
+  letter-spacing: -0.042em;
+}
+
+nav {
+  float: right;
+  font-size: 17px;
+}
+
+nav a {
+  margin-left: 24px;
+}
+
+nav .active {
+  color: #065fca;
+}
+
+main {
+  margin: 58px 0 0;
+}
+
+h1, h2 {
+  margin: 0;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+h1 {
+  font-size: 44px;
+}
+
+h2 {
+  font-size: 26px;
+  margin-top: 44px;
+  letter-spacing: -0.03em;
+}
+
+p {
+  margin: 18px 0;
+}
+
+.intro h1 {
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.intro p {
+  font-size: 21px;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  max-width: 26em;
+  color: #38383c;
+}
+
+.links {
+  font-size: 17px;
+}
+
+.links a {
+  display: inline-block;
+  margin-right: 18px;
+}
+
+.links a:last-child {
+  margin-right: 0;
+}
+
+#about {
+  padding-top: 12px;
+}
+
+.section-title {
+  margin: 62px 0 0;
+}
+
+.section-title a {
+  float: right;
+  font-size: 17px;
+  line-height: 30px;
+}
+
+.projects, .directory {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+}
+
+.projects li, .directory li, footer {
+  border-top: 1px solid #e2e2e5;
+}
+
+.projects a {
+  position: relative;
+  display: block;
+  padding: 20px 32px 20px 74px;
+  color: inherit;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.projects a:after {
+  content: "›";
+  position: absolute;
+  top: 50%;
+  right: 3px;
+  margin-top: -0.55em;
+  color: #88888e;
+  font: 30px/1 Helvetica, Arial, sans-serif;
+}
+
+.projects img {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  margin-top: -28px;
+}
+
+.projects strong {
+  display: block;
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+
+.projects span {
+  display: block;
+  color: #5e5e63;
+  margin-top: 3px;
+  font-size: 17px;
+}
+
+.projects a:hover strong, .projects a:focus strong {
+  color: #065fca;
+}
+
+.directory {
+  margin: 32px 0;
+  word-wrap: break-word;
+}
+
+.directory a {
+  display: block;
+  padding: 16px 0;
+}
+
+.project-icon {
+  float: right;
+  margin: 0 0 20px 22px;
+}
+
+article .links {
+  margin: 14px 0 32px;
+}
+
+article .subtitle {
+  margin: 12px 0;
+  color: #5e5e63;
+}
+
+article .links + p {
+  clear: both;
+}
+
+article ul {
+  padding-left: 1.2em;
+}
+
+figure {
+  margin: 26px 0 40px;
+  text-align: center;
+}
+
+figure img {
+  max-height: 600px;
+  vertical-align: middle;
+}
+
+figcaption {
+  margin-top: 10px;
+  color: #5e5e63;
+  font-size: 16px;
+}
+
+footer {
+  margin: 56px 0 0;
+  padding: 20px 0 36px;
+  line-height: 31px;
+  font-size: 16px;
+  color: #69696d;
+}
+
+footer img {
+  float: right;
+}
+
+@media (max-width: 760px) {
+  header { padding-top: 24px; }
+  main { margin-top: 40px; }
+  h1 { font-size: 36px; }
+  .intro h1 { font-size: 28px; }
+  h2 { font-size: 23px; }
+  .intro p { font-size: 18px; max-width: none; }
+  .section-title { margin-top: 44px; }
+  .section-title a { line-height: 26px; font-size: 16px; }
+  .projects a { padding: 17px 23px 17px 60px; }
+  .projects img { width: 46px; margin-top: -23px; }
+  .projects strong { font-size: 18px; }
+  .projects span { font-size: 16px; }
+  .project-icon { width: 55px; }
+  footer { margin-top: 36px; }
+}
+
+@media (max-width: 520px) {
+  body { font-size: 17px; }
+  .name { font-size: 23px; }
+  article h1 { font-size: 30px; }
+  nav { font-size: 16px; }
+  nav a { margin-left: 10px; }
+  .links { font-size: 17px; }
+  .links a { margin-right: 10px; }
+  .intro .links a:first-child { display: block; margin-bottom: 12px; }
+}
+
+@media (max-width: 365px) {
+  nav { float: none; }
+  nav a { margin: 0 14px 0 0; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 21px; }
+  .intro h1 { font-size: 24px; }
+  .section-title a { font-size: 14px; }
+  .project-icon { width: 44px; margin-left: 10px; }
+}

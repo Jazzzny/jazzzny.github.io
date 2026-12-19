@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article>
+  <img class="project-icon" src="{{ page.icon | relative_url }}" width="80" height="80" alt="">
+  <h1>{{ page.title | escape }}</h1>
+  <p class="subtitle">{{ page.description | escape }} · {{ page.years }}</p>
+  <div class="links">
+    <a class="external" href="https://github.com/{{ page.repo }}">View on GitHub</a>
+    {% if page.website %}<a class="external" href="{{ page.website }}">View Website</a>{% endif %}
+  </div>
+  {{ content }}
+  <p><a href="{{ '/projects/' | relative_url }}">Back to all projects</a></p>
+</article>

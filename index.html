@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<div class="intro">
+  <h1>Hello there,</h1>
+  <p>I’m Jason, a Canadian university student with a passion for software development and fixing challenging problems, particularly those that involve hardware sustainability.</p>
+  <div class="links">
+    <a class="external" href="https://github.com/Jazzzny">GitHub</a>
+    <a class="external" href="mailto:jazzzny225&#64;gmail.com">Email</a>
+  </div>
+</div>
+
+<div class="section-title">
+  <a href="{{ '/projects/' | relative_url }}">All projects</a>
+  <h2>Selected projects</h2>
+</div>
+{% assign selected = site.projects | concat: site.data.external_projects | where_exp: 'project', 'project.featured_order' | sort: 'featured_order' %}
+{% include projects.html items=selected %}
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I’m familiar with a variety of programming languages, including Python, C++, and Java. I have experience with web development and app development, and I’m always looking to learn more.</p>
+  <p>In particular, I have a soft spot for older Apple computers and software. I have ported numerous applications and frameworks to older versions of macOS and Mac OS X, including Discord and Java 21 to decade-old releases of macOS and a modern and secure web browser to Mac OS X 10.6 Snow Leopard (circa 2009).</p>
+  <p>I’ve also created several low-level patches for running modern versions of macOS on unsupported hardware, including a Kext (Kernel Extension) to provide support for certain unsupported AMD video cards, another Kext to restore support for keymappings on 15 year-old Macs, a method to unlock OpenCL on patched graphics drivers, and many more, which I often contribute to the OpenCore Legacy Patcher project.</p>
+</section>

@@ -1,0 +1,12 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+categories: [Modern macOS, Legacy Mac OS X, Cross-Platform]
+---
+<h1>Projects</h1>
+{% for category in page.categories %}
+  <h2 id="{{ category | replace: ' ', '%20' }}">{{ category }}</h2>
+  {% assign projects = site.projects | concat: site.data.external_projects | where: 'category', category | sort: 'order' %}
+  {% include projects.html items=projects %}
+{% endfor %}

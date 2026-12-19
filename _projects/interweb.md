@@ -1,24 +1,20 @@
 ---
-layout: page
-title: InterWeb Web Browser for Mac OS X 10.6
-description: 2023-Present
-img: assets/img/interweb/InterWebLogo.png
-importance: 1
+title: InterWeb
+description: Web Browser for Mac OS X 10.6
+years: 2023-Present
+repo: Jazzzny/interweb55-snowleopard
+icon: /assets/icons/interweb.png
+order: 5
 category: Legacy Mac OS X
-related_publications: false
+website: https://interweb.jazzzny.me/
 ---
-
-<h3>
-    <a href="https://github.com/Jazzzny/basilisk55-snowleopard">View on GitHub</a>
-</h3>
-<h3>
-    <a href="https://interweb.jazzzny.me">View Website</a>
-</h3>
-<br>
 
 InterWeb is a secure, modern, and open-source web browser for Mac OS X 10.6 based on Roytam1's Basilisk 55 Moebius codebase, select patches from ParrotGeek1, and numerous of my own modifications. It is designed to provide a modern browsing experience on Snow Leopard, with support for modern web standards and security features.
 
+InterWeb 55 has been superseded by [PowerFox](https://powerfox.org/).
+
 ## Features
+
 - Support for TLS 1.3 and modern cipher suites
 - Compilant with modern web standards - HTML5, CSS3, and JavaScript
 - Open-source
@@ -28,18 +24,10 @@ InterWeb is a secure, modern, and open-source web browser for Mac OS X 10.6 base
 
 ## Screenshots
 
-<div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/interweb/InterWeb1.png" title="SSL/TLS Test" class="img-fluid rounded z-depth-1" %}
-</div>
+{% include screenshot.html src="/assets/img/interweb/InterWeb1.png" caption="SSL/TLS Test" %}
 
-<div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/interweb/InterWeb2.png" title="Discord Website" class="img-fluid rounded z-depth-1" %}
-</div>
+{% include screenshot.html src="/assets/img/interweb/InterWeb2.png" caption="Discord Website" %}
 
-<div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/interweb/InterWeb3.png" title="Github Website" class="img-fluid rounded z-depth-1" %}
-</div>
+{% include screenshot.html src="/assets/img/interweb/InterWeb3.png" caption="Github Website" %}
 
-<div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/interweb/InterWeb4.png" title="WebGL Demo" class="img-fluid rounded z-depth-1" %}
-</div>
+{% include screenshot.html src="/assets/img/interweb/InterWeb4.png" caption="WebGL Demo" %}

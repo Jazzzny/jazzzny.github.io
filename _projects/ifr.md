@@ -1,21 +1,17 @@
 ---
-layout: page
-title: iFR - A simple yet powerful UI for flashrom
-description: 2023-Present
-img: https://github.com/Jazzzny/iFR/blob/main/img/iFR.png?raw=true
-importance: 1
+title: iFR
+description: A simple yet powerful UI for flashrom
+years: 2023-Present
+repo: Jazzzny/iFR
+icon: /assets/icons/ifr.png
+order: 6
 category: Cross-Platform
-related_publications: false
 ---
-
-<h3>
-    <a href="https://github.com/Jazzzny/iFR">View on GitHub</a>
-</h3>
-<br>
 
 iFR is a GUI for the open-source flashrom utility, designed to make flashing EEPROM chips as easy as possible for users of all skill levels. It is built with WxPython (native UI) and Python 3, and is available for any platform where flashrom and WxPython are supported.
 
 ## Features
+
 - Native Flashrom GUI
 - Read and write ROM images
 - Pad/unpad ROM images
@@ -28,6 +24,4 @@ iFR is a GUI for the open-source flashrom utility, designed to make flashing EEP
 
 ## Screenshots
 
-<div align="center">
-             <img src="https://github.com/Jazzzny/iFR/blob/main/img/GUI.png?raw=true" height="500px" alt="A screenshot of the iFR GUI">
-</div>
+{% include screenshot.html src="/assets/img/ifr/GUI.png" caption="A screenshot of the iFR GUI" %}
