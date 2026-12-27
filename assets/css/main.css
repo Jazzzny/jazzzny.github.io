@@ -72,6 +72,7 @@ h2 {
   font-size: 26px;
   margin-top: 44px;
   letter-spacing: -0.03em;
+  font-weight: 600;
 }
 
 p {
@@ -158,6 +159,7 @@ p {
   display: block;
   font-size: 21px;
   letter-spacing: -0.02em;
+  font-weight: 600;
 }
 
 .projects span {
